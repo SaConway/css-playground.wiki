@@ -1,7 +1,8 @@
-1. cd dist
-2. git init
-3. git remote add origin https://github.com/SaConway/minimal-productivity-apps.git
-4. git checkout -b gh-pages
-5. git add .
-6. git commit -m "build"
-7. git push -u -f origin gh-pages
+1. delete .git folder in dist
+2. cd dist
+3. git init
+4. git remote add origin https://github.com/SaConway/minimal-productivity-apps.git
+5. git checkout -b gh-pages
+6. git add .
+7. git commit -m "build"
+8. git push -u -f origin gh-pages
